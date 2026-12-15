@@ -2,7 +2,9 @@
 import BlogPost from "../components/BlogPost.astro";
 import BaseLayout from "../layouts/BaseLayout.astro";
 
-const rawPosts = await Astro.glob("../posts/*.md");
+const rawPosts = Object.values(
+    import.meta.glob("../posts/*.md", { eager: true })
+);
 const sortedPosts = rawPosts.sort((a, b) => {
     return Date.parse(b.frontmatter.pubDate) - Date.parse(a.frontmatter.pubDate);
 });
