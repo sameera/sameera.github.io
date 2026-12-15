@@ -10,8 +10,12 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/check": "^0.7.0",
-    "astro": "^4.8.5",
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.5.2",
     "typescript": "^5.4.5"
+  },
+  "overrides": {
+    "css-what": "^8.1.0",
+    "css-select": "^7.0.0"
   }
 }
